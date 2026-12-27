@@ -12,6 +12,7 @@ get_yaml() {
 
 site_title=$(get_yaml site-title)
 site_rubric=$(get_yaml site-rubric)
+freenet_id=$(get_yaml freenet-id)
 
 printf -- '---\ntitle: "%s"\n---\n\n' "$site_title"
 
@@ -30,6 +31,8 @@ printf '## Recent Entries\n\n'
 printf '\n'
 
 printf '[RSS Feed](/rss.xml).\n\n'
+printf 'Also [on Freenet](http://127.0.0.1:7509/v1/contract/web/%s/)' "$freenet_id"
+printf ' (needs a running [Freenet](https://freenet.org/) node).\n\n'
 
 printf '## Archives\n\n'
 find . '(' -path '*.git' -o -path '*public' ')' -prune -o -type d -name '20*' -printf '%P\n' \

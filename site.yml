@@ -2,5 +2,6 @@ root: https://eseth.org
 site-title: Esoteric Rubbish
 site-rubric: Rambling so utterly bereft of purpose or brevity or praticality or utility or decorum.
 author: Seth House
+freenet-id: 5NvkarkHP9mDziAF5dHW6X3QzrxMQ9ozMA9LAafwzJL
 css:
   - /base.css

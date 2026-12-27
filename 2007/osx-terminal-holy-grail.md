@@ -21,7 +21,7 @@ anti-aliased fonts, 256-colors and it's unbelievably fast! Eyeball the
 screenshot below--a 256-color terminal is *so* worth the effort--this
 is mrxvt running Gnu Screen running Vim.
 
-![Vim running in Gnu Screen running inside mrxvt](./mrxvt-term.png)
+_(Screenshot lost: Vim running in Gnu Screen running inside mrxvt.)_
 
 Although I had to compile it myself, I had no issues with the following:
 `./configure --enable-everything --disable-debug --disable-greek`.

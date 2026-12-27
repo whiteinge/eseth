@@ -9,7 +9,7 @@ ReST for Markdown and Textile Users
 ReStructuredText is freaking huge so users of lighter-weight markup
 languages can be easily put off. This is an *absolute basics* quickref
 to ReST for those kinds of users. Eye-ball the
-[Closing](rest-for-markdown-and-textile-users.html#closing) at the
+[Closing](#closing) at the
 bottom for a bit more perspective.
 
 Headers

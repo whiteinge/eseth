@@ -166,7 +166,7 @@ repositories called `vcs_info`. You can read about it in zshcontrib(1).
 
 See also: [Git in Zsh](../2010/git-in-zsh.html)
 
-See also: [HG in Zsh](../2010/hg-in-zsh.rst)
+See also: [HG in Zsh](../2010/hg-in-zsh.html)
 
 When it detects that we are inside some VCS repository it fills the
 variable `$vcs_info_msg_0_` so lets add that variable to our array only

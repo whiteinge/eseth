@@ -16,7 +16,7 @@ for a (very) minimal Firefox UI footprint (pictured)._
 
 _The original post follows._
 
-![A minimal Firefox window layout](./firefox-layout.jpg)
+_(Screenshot lost: a minimal Firefox window layout.)_
 
 The web is my platform of choice. It really boils down to simplicity in
 boxen hopping. I routinely jump between my laptop, home desktop, home

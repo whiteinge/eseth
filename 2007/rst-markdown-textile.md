@@ -9,7 +9,7 @@ RestructuredText, Markdown, and Textile (and typography)
 I used to be a huge Textile fanboy. It took quite a bit to drag me
 (kicking and screaming) to another lightweight markup language. I now
 use RestructuredText for a [variety of
-reasons](rest-for-markdown-and-textile-users.html#closing). The main
+reasons](rst-for-textile-users.html#closing). The main
 reason I stuck with Textile so long is because the output produces such
 [awesome typographic
 niceties](http://rpc.textpattern.com/help/?item=intro).
